@@ -17,7 +17,8 @@
 .note { color: var(--muted); max-width: 46em; margin: .8em auto; }
 .legend { list-style: none; padding: 0; margin: 1em auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1em; max-width: 1300px; }
 .legend li { background: var(--card); border: 2px solid var(--line); border-radius: var(--radius); padding: .8em; display: flex; flex-direction: column; gap: .3em; }
-.legend img { max-height: 16vh; object-fit: contain; }
+.legend img { height: 12vh; object-fit: contain; }
+.hero-pic { display: block; width: auto; max-width: 100%; height: 20vh; margin: 0 auto .2em; border-radius: 16px; }
 .legend b { font-size: 1.2em; color: var(--accent); }
 @media (max-width: 800px) { .legend { grid-template-columns: 1fr; } }
 
@@ -47,7 +48,7 @@
 .col-head { width: 100%; display: grid; grid-template-columns: 4.5em 1fr; gap: .6em; align-items: center; text-align: left; background: var(--card); border: 2px solid var(--line); border-radius: 12px; padding: .5em; position: relative; }
 .col-head:not(:disabled) { cursor: pointer; border-color: var(--accent); }
 .col-head:not(:disabled):hover { background: #eef5f1; }
-.col-head img { width: 4.5em; height: 3em; object-fit: contain; }
+.col-head img { width: 4.5em; height: 4.5em; object-fit: contain; }
 .col-head b { display: block; font-size: 1.15em; color: var(--accent); }
 .col-head small { display: block; color: var(--muted); font-size: .8em; line-height: 1.3; }
 .drop-hint { grid-column: 1 / -1; font-weight: 700; color: var(--accent); text-align: center; font-size: .9em; }

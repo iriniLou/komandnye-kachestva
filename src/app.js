@@ -92,6 +92,7 @@ function startScreen() {
   document.getElementById("progress").textContent = "";
   show(h("section", { class: "screen" },
     h("div", { class: "hero" },
+      h("img", { class: "hero-pic", src: DATA.start.img, alt: "" }),
       h("h2", {}, DATA.start.heading),
       h("p", { class: "lead" }, DATA.start.text),
       h("ul", { class: "legend" }, DATA.groups.map((g) =>
@@ -118,6 +119,7 @@ function render(finished) {
     )));
   const scr = h("section", { class: "screen" },
     finished ? h("div", { class: "hero fin" },
+      h("img", { class: "hero-pic", src: DATA.final.img, alt: "" }),
       h("h2", {}, DATA.final.heading),
       h("p", { class: "final-msg" }, "«" + DATA.final.text + "»"),
       h("p", { class: "class-q" }, h("b", {}, "Вопрос: "), DATA.final.question),
