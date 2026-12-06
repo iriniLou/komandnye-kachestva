@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Диагностика командных качеств</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232f5d50'/%3E%3Ccircle cx='11' cy='12' r='4' fill='%23fff'/%3E%3Ccircle cx='21' cy='12' r='4' fill='%23fff'/%3E%3Cpath d='M4 26c1-6 13-6 14 0M14 26c1-6 13-6 14 0' fill='%23fff'/%3E%3C/svg%3E">
+<!--
+  «Диагностика командных качеств» — интерактив для «Разговоров о важном» (14.12.2026), 10–11 классы и 1 курс СПО.
+  Файлы: data.js — все тексты; app.js — логика; core.js / core.css — общие функции и оформление;
+  style.css — цвета и оформление этого интерактива; img/ — картинки.
+  Открыть: двойной клик по index.html (интернет не нужен).
+-->
+<link rel="stylesheet" href="core.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <h1 id="title">Диагностика командных качеств<span class="sub" id="subtitle"></span></h1>
+  <span class="progress-text" id="progress" aria-live="polite"></span>
+  <div id="restart"></div>
+</header>
+
+<main id="main"></main>
+
+<script src="data.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
